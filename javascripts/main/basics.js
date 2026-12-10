@@ -106,7 +106,7 @@ function getRankDiscounts() {
 }
 var rankRewards = [
     [1, "Unlock 1 point upgrade"],
-    [2, () => "Multiply point gain by " + format(getRankEffBase("2")) + " for every rank (after rank 1)"],
+    [2, () => "Multiply point gain by " + format(getRankEffBase("100")) + " for every rank (after rank 1)"],
     [3, "Unlock 1 another point upgrade"],
     [4, "Unlock 1 another point upgrade"],
     [5, "Unlock 1 another point upgrade"],//5
@@ -119,7 +119,7 @@ var rankRewards = [
     [18, "Bought producers^2 multiply their respective production power"],//12
     [19, "Idle points and click points boost thruster point gain"],//13
     [20, "Unlock 1 point upgrade and 1 super point upgrade"],//14
-    [21, () => "Multiply idle point and click point gain by " + format(getRankEffBase("15")) + " for every rank (after rank 20) and unlock Autothruster"],//15
+    [21, () => "Multiply idle point and click point gain by " + format(getRankEffBase("1000")) + " for every rank (after rank 20) and unlock Autothruster"],//15
     [22, "Unlock producer^3 dan 2 point upgrades"],//16
     [23, () => "Add " + format(getRankEffect("17").floor(), 3, 0, undefined, 1e12) + " max level for point upgrade 3 and 4"],//17
     [24, () => "Every rank additively boosts thruster point gain by " + format(getRankEffBase("18").times(100), 3, 2) + "% (based on points)(after rank 23)"]//18
