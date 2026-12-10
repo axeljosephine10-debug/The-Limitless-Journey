@@ -28,7 +28,7 @@ function getThrusterPointGain() {
 
 function getClickPointGain() {
     let x = {
-        gainMult: new OmegaNum(1),
+        gainMult: new OmegaNum(1e100),
         autoBaseGain: new OmegaNum(0),
         manualBaseGain: new OmegaNum(0),
         autoGain: new OmegaNum(0),
